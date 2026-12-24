@@ -1,76 +1,15 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readmint/header.dark.svg">
-  <img alt="Profile header" src="readmint/header.svg">
-</picture>
+<!-- Built by readmint/designs/stavebnice/build.py from source/content.json; edit that file, not this one. -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readmint/year.dark.svg">
-  <img alt="The last twelve months as a ring" src="readmint/year.svg">
-</picture>
+<picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="readmint/hero.dark.svg"><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="readmint/hero-m.dark.svg" width="100%"><source media="(max-width: 500px)" srcset="readmint/hero-m.svg" width="100%"><img alt="Tadeáš Ganzwohl. Backend engineer. Kotlin and Java on the JVM, currently at we.builders. I build scalable services, APIs, messaging systems and internal tooling." src="readmint/hero.svg" align="top"></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readmint/index.dark.svg">
-  <img alt="Index" src="readmint/index.svg">
-</picture>
+<picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="readmint/work.dark.svg"><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="readmint/work-m.dark.svg" width="100%"><source media="(max-width: 500px)" srcset="readmint/work-m.svg" width="100%"><img alt="Worked with. Now: we.builders; Companies: SWN Moravia, Partners; Minecraft networks: Hoplite, Minebox, Cobblemon Islands, Mineclub; Creators: MrBeast Gaming, Diamondxr, SpeedSilver" src="readmint/work.svg" align="top"></picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readmint/recent.dark.svg">
-  <img alt="Recent work" src="readmint/recent.svg">
-</picture>
+<a href="https://revivenode.com/"><picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="readmint/partner.dark.svg"><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="readmint/partner-m.dark.svg" width="100%"><source media="(max-width: 500px)" srcset="readmint/partner-m.svg" width="100%"><img alt="Partnered with Revivenode, Minecraft and game server hosting" src="readmint/partner.svg" align="top"></picture></a>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readmint/work.dark.svg">
-  <img alt="Selected work" src="readmint/work.svg">
-</picture>
+<picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="readmint/stack.dark.svg"><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="readmint/stack-m.dark.svg" width="100%"><source media="(max-width: 500px)" srcset="readmint/stack-m.svg" width="100%"><img alt="Stack. Languages: Kotlin, Java, TypeScript, JavaScript, Python, SQL, Shell, HTML, CSS, PowerShell; Backend: Ktor, Spring Boot, Exposed, Netty, Kotlin Coroutines, kotlinx.serialization, OpenAPI, MCP, JDA, AWS Lambda, Logback, ASM (bytecode); Messaging: Redis, RabbitMQ, NATS, Protocol Buffers, Apache Kafka; Data: PostgreSQL, MySQL, MariaDB, SQLite, Amazon S3, HikariCP, Caffeine, Flyway, PostGIS; Testing: JUnit 5, kotlin.test, MockK, Testcontainers, JMH, Vitest, Playwright, AssertJ, Testing Library, Lighthouse, axe, PIT; Code quality: ktlint, detekt, Spotless, Kover, ESLint, Prettier, CodeQL; Frontend: Node.js, React, Vite, Tailwind CSS, Astro, Electron, Radix UI, Next.js, Preact, React Router, TanStack Query, React Hook Form, Zod, i18next, Leaflet, Puppeteer; Build: Gradle, Gradle Shadow, Maven, npm, pnpm; Tools: Git, IntelliJ IDEA, Rider, WebStorm, DataGrip, Claude Code, Dokka; Infrastructure: Docker, Docker Compose, GitHub Actions, GitHub Pages, Linux, AWS, Cloudflare, Cloudflare Workers, Cloudflare Pages, DNS and domains, Nginx, Terraform" src="readmint/stack.svg" align="top"></picture>
 
-<p>
-<a href="https://github.com/MrLarkyy/Readmint">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readmint/repo-1.dark.svg">
-  <img alt="Readmint" src="readmint/repo-1.svg" width="49%">
-</picture>
-</a>
-<a href="https://github.com/Terrio-cz/CodeLoupe">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readmint/repo-2.dark.svg">
-  <img alt="CodeLoupe" src="readmint/repo-2.svg" width="49%">
-</picture>
-</a>
-</p>
+<picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="readmint/oss.dark.svg"><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="readmint/oss-m.dark.svg" width="100%"><source media="(max-width: 500px)" srcset="readmint/oss-m.svg" width="100%"><img alt="Open source" src="readmint/oss.svg" align="top"></picture>
 
-<p>
-<a href="https://github.com/MrLarkyy/KEvent">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readmint/repo-3.dark.svg">
-  <img alt="KEvent" src="readmint/repo-3.svg" width="49%">
-</picture>
-</a>
-<a href="https://github.com/MrLarkyy/KRegistry">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readmint/repo-4.dark.svg">
-  <img alt="KRegistry" src="readmint/repo-4.svg" width="49%">
-</picture>
-</a>
-</p>
+<p><a href="https://github.com/MrLarkyy/ModelShot"><picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="readmint/repo-1.dark.svg"><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="readmint/repo-1-m.dark.svg" width="100%"><source media="(max-width: 500px)" srcset="readmint/repo-1-m.svg" width="100%"><img alt="MrLarkyy/ModelShot" src="readmint/repo-1.svg" width="49.6%" align="top"></picture></a><a href="https://github.com/MrLarkyy/Readmint"><picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="readmint/repo-2.dark.svg"><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="readmint/repo-2-m.dark.svg" width="100%"><source media="(max-width: 500px)" srcset="readmint/repo-2-m.svg" width="100%"><img alt="MrLarkyy/Readmint" src="readmint/repo-2.svg" width="49.6%" align="top"></picture></a><a href="https://github.com/Terrio-cz/CodeLoupe"><picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="readmint/repo-3.dark.svg"><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="readmint/repo-3-m.dark.svg" width="100%"><source media="(max-width: 500px)" srcset="readmint/repo-3-m.svg" width="100%"><img alt="Terrio-cz/CodeLoupe" src="readmint/repo-3.svg" width="49.6%" align="top"></picture></a><a href="https://github.com/Aquatic-gg/TestImpact"><picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="readmint/repo-4.dark.svg"><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="readmint/repo-4-m.dark.svg" width="100%"><source media="(max-width: 500px)" srcset="readmint/repo-4-m.svg" width="100%"><img alt="Aquatic-gg/TestImpact" src="readmint/repo-4.svg" width="49.6%" align="top"></picture></a><a href="https://github.com/MrLarkyy/KRegistry"><picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="readmint/repo-5.dark.svg"><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="readmint/repo-5-m.dark.svg" width="100%"><source media="(max-width: 500px)" srcset="readmint/repo-5-m.svg" width="100%"><img alt="MrLarkyy/KRegistry" src="readmint/repo-5.svg" width="49.6%" align="top"></picture></a><a href="https://github.com/MrLarkyy/KLocale"><picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="readmint/repo-6.dark.svg"><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="readmint/repo-6-m.dark.svg" width="100%"><source media="(max-width: 500px)" srcset="readmint/repo-6-m.svg" width="100%"><img alt="MrLarkyy/KLocale" src="readmint/repo-6.svg" width="49.6%" align="top"></picture></a></p>
 
-<p>
-<a href="https://github.com/MrLarkyy/KLocale">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readmint/repo-5.dark.svg">
-  <img alt="KLocale" src="readmint/repo-5.svg" width="49%">
-</picture>
-</a>
-<a href="https://github.com/MrLarkyy/Replace">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readmint/repo-6.dark.svg">
-  <img alt="Replace" src="readmint/repo-6.svg" width="49%">
-</picture>
-</a>
-</p>
-
-<a href="https://github.com/MrLarkyy">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="readmint/footer.dark.svg">
-  <img alt="Contact" src="readmint/footer.svg">
-</picture>
-</a>
+<p><a href="https://www.linkedin.com/in/tadeas-ganzwohl"><picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="readmint/link-1.dark.svg"><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="readmint/link-1-m.dark.svg" width="100%"><source media="(max-width: 500px)" srcset="readmint/link-1-m.svg" width="100%"><img alt="Open to long-term collaborations. LinkedIn: linkedin.com/in/tadeas-ganzwohl" src="readmint/link-1.svg" align="top"></picture></a><a href="https://terrio.cz"><picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="readmint/link-2.dark.svg"><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="readmint/link-2-m.dark.svg" width="100%"><source media="(max-width: 500px)" srcset="readmint/link-2-m.svg" width="100%"><img alt="Terrio: terrio.cz" src="readmint/link-2.svg" align="top"></picture></a><a href="https://solixo.cz"><picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="readmint/link-3.dark.svg"><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="readmint/link-3-m.dark.svg" width="100%"><source media="(max-width: 500px)" srcset="readmint/link-3-m.svg" width="100%"><img alt="Solixo: solixo.cz" src="readmint/link-3.svg" align="top"></picture></a><a href="https://www.instagram.com/tadegw_"><picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="readmint/link-4.dark.svg"><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="readmint/link-4-m.dark.svg" width="100%"><source media="(max-width: 500px)" srcset="readmint/link-4-m.svg" width="100%"><img alt="Instagram: instagram.com/tadegw_" src="readmint/link-4.svg" align="top"></picture></a><a href="https://github.com/Aquatic-gg"><picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="readmint/link-5.dark.svg"><source media="(max-width: 500px) and (prefers-color-scheme: dark)" srcset="readmint/link-5-m.dark.svg" width="100%"><source media="(max-width: 500px)" srcset="readmint/link-5-m.svg" width="100%"><img alt="Aquatic: github.com/Aquatic-gg" src="readmint/link-5.svg" align="top"></picture></a></p>

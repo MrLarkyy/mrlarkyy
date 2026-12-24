@@ -1,0 +1,75 @@
+{
+ "$schema": "https://raw.githubusercontent.com/MrLarkyy/Readmint/main/packages/format/schema/design-v0.schema.json",
+ "version": 0,
+ "title": "Open source",
+ "canvas": {
+  "width": 840,
+  "height": 93
+ },
+ "assets": {
+  "fonts": {
+   "medium": {
+    "family": "Instrument Sans",
+    "src": "fonts/InstrumentSans-Medium.ttf",
+    "weight": 500,
+    "licence": {
+     "embedding": "allowed",
+     "name": "OFL-1.1"
+    }
+   }
+  }
+ },
+ "palette": {
+  "light": {
+   "fg": "#1f2328",
+   "mut": "#59636e",
+   "line": "#e1e5ea"
+  },
+  "dark": {
+   "fg": "#f0f6fc",
+   "mut": "#9198a1",
+   "line": "#2a313c"
+  }
+ },
+ "components": {
+  "section": {
+   "props": {
+    "theme": {
+     "type": "enum",
+     "values": [
+      "light",
+      "dark"
+     ],
+     "default": "light"
+    }
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0,
+     "y": 48,
+     "width": 840,
+     "height": 1,
+     "fill": "{{ palette.fg }}"
+    },
+    {
+     "type": "text",
+     "x": 0,
+     "y": 63,
+     "content": "Open source",
+     "font": "medium",
+     "fontSize": 22,
+     "lineHeight": 1.27273,
+     "fill": "{{ palette.fg }}",
+     "letterSpacing": -0.44
+    }
+   ]
+  }
+ },
+ "layers": [
+  {
+   "type": "component",
+   "ref": "section"
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "$schema": "https://raw.githubusercontent.com/MrLarkyy/Readmint/main/packages/format/schema/design-v0.schema.json",
+ "version": 0,
+ "title": "Partnered with Revivenode",
+ "description": "Minecraft and game server hosting",
+ "canvas": {
+  "width": 320,
+  "height": 81
+ },
+ "assets": {
+  "fonts": {
+   "regular": {
+    "family": "Instrument Sans",
+    "src": "fonts/InstrumentSans-Regular.ttf",
+    "weight": 400,
+    "licence": {
+     "embedding": "allowed",
+     "name": "OFL-1.1"
+    }
+   },
+   "medium": {
+    "family": "Instrument Sans",
+    "src": "fonts/InstrumentSans-Medium.ttf",
+    "weight": 500,
+    "licence": {
+     "embedding": "allowed",
+     "name": "OFL-1.1"
+    }
+   }
+  },
+  "images": {
+   "revivenode": {
+    "src": "images/revivenode.png"
+   }
+  }
+ },
+ "palette": {
+  "light": {
+   "fg": "#1f2328",
+   "mut": "#59636e",
+   "line": "#e1e5ea"
+  },
+  "dark": {
+   "fg": "#f0f6fc",
+   "mut": "#9198a1",
+   "line": "#2a313c"
+  }
+ },
+ "components": {
+  "section": {
+   "props": {
+    "theme": {
+     "type": "enum",
+     "values": [
+      "light",
+      "dark"
+     ],
+     "default": "light"
+    }
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0,
+     "y": 0,
+     "width": 320,
+     "height": 1,
+     "fill": "{{ palette.line }}"
+    },
+    {
+     "type": "rect",
+     "x": 0,
+     "y": 80,
+     "width": 320,
+     "height": 1,
+     "fill": "{{ palette.line }}"
+    },
+    {
+     "type": "image",
+     "asset": "revivenode",
+     "x": 0,
+     "y": 24.5,
+     "width": 32,
+     "height": 32,
+     "alt": ""
+    },
+    {
+     "type": "text",
+     "x": 44,
+     "y": 18,
+     "content": "Partnered with Revivenode",
+     "font": "medium",
+     "fontSize": 17,
+     "lineHeight": 1.41176,
+     "fill": "{{ palette.fg }}",
+     "letterSpacing": -0.17
+    },
+    {
+     "type": "text",
+     "x": 44,
+     "y": 42,
+     "content": "Minecraft and game server hosting",
+     "font": "regular",
+     "fontSize": 14,
+     "lineHeight": 1.42857,
+     "fill": "{{ palette.mut }}"
+    }
+   ]
+  }
+ },
+ "layers": [
+  {
+   "type": "component",
+   "ref": "section"
+  }
+ ]
+}

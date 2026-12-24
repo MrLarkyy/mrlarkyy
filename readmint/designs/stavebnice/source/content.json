@@ -1,0 +1,228 @@
+{
+  "name": "Tadeáš Ganzwohl",
+  "role": "Backend engineer. Kotlin and Java on the JVM, currently at we.builders.",
+  "caption": "15,361 contributions, December 2025 to December 2026. One block is thirty of them.",
+  "statement": ["I build scalable services, APIs, messaging", "systems and internal tooling."],
+  "workedWith": [
+    [
+      "Now",
+      [
+        "we.builders"
+      ]
+    ],
+    [
+      "Companies",
+      ["SWN Moravia", "Partners"]
+    ],
+    [
+      "Minecraft networks",
+      [
+        "Hoplite",
+        "Minebox",
+        "Cobblemon Islands",
+        "Mineclub"
+      ]
+    ],
+    [
+      "Creators",
+      [
+        "MrBeast Gaming",
+        "Diamondxr",
+        "SpeedSilver"
+      ]
+    ]
+  ],
+  "partner": {
+    "title": "Partnered with Revivenode",
+    "text": "Minecraft and game server hosting",
+    "site": "revivenode.com",
+    "url": "https://revivenode.com/",
+    "image": "revivenode"
+  },
+  "contact": {
+    "title": ["Open to long-term", "collaborations."],
+    "text": ["Backend-heavy projects, tooling and infrastructure.", "Best reached on LinkedIn."],
+    "links": [
+      [
+        "LinkedIn",
+        "linkedin.com/in/tadeas-ganzwohl",
+        "https://www.linkedin.com/in/tadeas-ganzwohl"
+      ],
+      [
+        "Terrio",
+        "terrio.cz",
+        "https://terrio.cz"
+      ],
+      [
+        "Solixo",
+        "solixo.cz",
+        "https://solixo.cz"
+      ],
+      [
+        "Instagram",
+        "instagram.com/tadegw_",
+        "https://www.instagram.com/tadegw_"
+      ],
+      [
+        "Aquatic",
+        "github.com/Aquatic-gg",
+        "https://github.com/Aquatic-gg"
+      ]
+    ]
+  },
+  "pinned": [
+    "MrLarkyy/ModelShot",
+    "MrLarkyy/Readmint",
+    "Terrio-cz/CodeLoupe",
+    "Aquatic-gg/TestImpact",
+    "MrLarkyy/KRegistry",
+    "MrLarkyy/KLocale"
+  ],
+  "stack": [
+    [
+      "Languages",
+      [
+        ["Kotlin", "kotlin"],
+        ["Java", "openjdk"],
+        ["TypeScript", "typescript"],
+        ["JavaScript", "javascript"],
+        ["Python", "python"],
+        ["SQL", null],
+        ["Shell", "gnubash"],
+        ["HTML", "html5"],
+        ["CSS", "css3"],
+        ["PowerShell", "powershell"]
+      ]
+    ],
+    [
+      "Backend",
+      [
+        ["Ktor", "ktor"],
+        ["Spring Boot", "springboot"],
+        ["Exposed", null],
+        ["Netty", null],
+        ["Kotlin Coroutines", null],
+        ["kotlinx.serialization", null],
+        ["OpenAPI", "openapiinitiative"],
+        ["MCP", "modelcontextprotocol"],
+        ["JDA", "discord"],
+        ["AWS Lambda", "awslambda"],
+        ["Logback", null],
+        ["ASM (bytecode)", null]
+      ]
+    ],
+    [
+      "Messaging",
+      [
+        ["Redis", "redis"],
+        ["RabbitMQ", "rabbitmq"],
+        ["NATS", "natsdotio"],
+        ["Protocol Buffers", null],
+        ["Apache Kafka", "apachekafka"]
+      ]
+    ],
+    [
+      "Data",
+      [
+        ["PostgreSQL", "postgresql"],
+        ["MySQL", "mysql"],
+        ["MariaDB", "mariadb"],
+        ["SQLite", "sqlite"],
+        ["Amazon S3", "amazons3"],
+        ["HikariCP", null],
+        ["Caffeine", null],
+        ["Flyway", "flyway"],
+        ["PostGIS", null]
+      ]
+    ],
+    [
+      "Testing",
+      [
+        ["JUnit 5", "junit5"],
+        ["kotlin.test", null],
+        ["MockK", null],
+        ["Testcontainers", null],
+        ["JMH", null],
+        ["Vitest", "vitest"],
+        ["Playwright", "playwright"],
+        ["AssertJ", null],
+        ["Testing Library", "testinglibrary"],
+        ["Lighthouse", "lighthouse"],
+        ["axe", null],
+        ["PIT", null]
+      ]
+    ],
+    [
+      "Code quality",
+      [
+        ["ktlint", null],
+        ["detekt", null],
+        ["Spotless", null],
+        ["Kover", null],
+        ["ESLint", "eslint"],
+        ["Prettier", "prettier"],
+        ["CodeQL", null]
+      ]
+    ],
+    [
+      "Frontend",
+      [
+        ["Node.js", "nodedotjs"],
+        ["React", "react"],
+        ["Vite", "vite"],
+        ["Tailwind CSS", "tailwindcss"],
+        ["Astro", "astro"],
+        ["Electron", "electron"],
+        ["Radix UI", "radixui"],
+        ["Next.js", "nextdotjs"],
+        ["Preact", "preact"],
+        ["React Router", "reactrouter"],
+        ["TanStack Query", "reactquery"],
+        ["React Hook Form", "reacthookform"],
+        ["Zod", "zod"],
+        ["i18next", "i18next"],
+        ["Leaflet", "leaflet"],
+        ["Puppeteer", "puppeteer"]
+      ]
+    ],
+    [
+      "Build",
+      [
+        ["Gradle", "gradle"],
+        ["Gradle Shadow", null],
+        ["Maven", "apachemaven"],
+        ["npm", "npm"],
+        ["pnpm", "pnpm"]
+      ]
+    ],
+    [
+      "Tools",
+      [
+        ["Git", "git"],
+        ["IntelliJ IDEA", "intellijidea"],
+        ["Rider", "rider"],
+        ["WebStorm", "webstorm"],
+        ["DataGrip", "datagrip"],
+        ["Claude Code", "claude"],
+        ["Dokka", null]
+      ]
+    ],
+    [
+      "Infrastructure",
+      [
+        ["Docker", "docker"],
+        ["Docker Compose", "docker"],
+        ["GitHub Actions", "githubactions"],
+        ["GitHub Pages", "githubpages"],
+        ["Linux", "linux"],
+        ["AWS", "amazonwebservices"],
+        ["Cloudflare", "cloudflare"],
+        ["Cloudflare Workers", "cloudflareworkers"],
+        ["Cloudflare Pages", "cloudflarepages"],
+        ["DNS and domains", null],
+        ["Nginx", "nginx"],
+        ["Terraform", "terraform"]
+      ]
+    ]
+  ]
+}

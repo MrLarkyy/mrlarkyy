@@ -23,5 +23,4 @@ jobs:
           login: MrLarkyy
           token: ${{ secrets.PROFILE }}
           commit-message: Update Readmint graphics
-          manifest: readmint/designs/year-ring/renders.json
-          props-file: readmint/designs/year-ring/settings.json
+          manifest: readmint/designs/stavebnice/renders.json

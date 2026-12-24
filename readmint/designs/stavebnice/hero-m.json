@@ -1,0 +1,146 @@
+{
+ "$schema": "https://raw.githubusercontent.com/MrLarkyy/Readmint/main/packages/format/schema/design-v0.schema.json",
+ "version": 0,
+ "title": "Tadeáš Ganzwohl",
+ "description": "Backend engineer. Kotlin and Java on the JVM, currently at we.builders. The last twelve months of contributions as a model built from blocks: a stack for every day, one block for every thirty contributions.",
+ "canvas": {
+  "width": 320,
+  "height": 425
+ },
+ "assets": {
+  "fonts": {
+   "regular": {
+    "family": "Instrument Sans",
+    "src": "fonts/InstrumentSans-Regular.ttf",
+    "weight": 400,
+    "licence": {
+     "embedding": "allowed",
+     "name": "OFL-1.1"
+    }
+   },
+   "medium": {
+    "family": "Instrument Sans",
+    "src": "fonts/InstrumentSans-Medium.ttf",
+    "weight": 500,
+    "licence": {
+     "embedding": "allowed",
+     "name": "OFL-1.1"
+    }
+   }
+  },
+  "images": {
+   "hero-mobile-light": {
+    "src": "images/hero-mobile-light.webp"
+   },
+   "hero-mobile-dark": {
+    "src": "images/hero-mobile-dark.webp"
+   }
+  }
+ },
+ "palette": {
+  "light": {
+   "fg": "#1f2328",
+   "mut": "#59636e",
+   "line": "#e1e5ea"
+  },
+  "dark": {
+   "fg": "#f0f6fc",
+   "mut": "#9198a1",
+   "line": "#2a313c"
+  }
+ },
+ "components": {
+  "section": {
+   "props": {
+    "theme": {
+     "type": "enum",
+     "values": [
+      "light",
+      "dark"
+     ],
+     "default": "light"
+    }
+   },
+   "layers": [
+    {
+     "type": "text",
+     "x": 0,
+     "y": 0,
+     "content": "Tadeáš Ganzwohl",
+     "font": "medium",
+     "fontSize": 39,
+     "lineHeight": 1.12821,
+     "fill": "{{ palette.fg }}",
+     "letterSpacing": -1.755
+    },
+    {
+     "type": "text",
+     "x": 0,
+     "y": 52,
+     "content": "Backend engineer. Kotlin and Java on the JVM, currently at we.builders.",
+     "font": "regular",
+     "fontSize": 16,
+     "lineHeight": 1.5,
+     "fill": "{{ palette.mut }}",
+     "width": 320
+    },
+    {
+     "type": "group",
+     "y": 110,
+     "width": 320,
+     "height": 137,
+     "clip": true,
+     "children": [
+      {
+       "type": "image",
+       "asset": "hero-mobile-light",
+       "y": -46,
+       "width": 320,
+       "height": 183,
+       "alt": "",
+       "if": "{{ props.theme == \"light\" }}"
+      },
+      {
+       "type": "image",
+       "asset": "hero-mobile-dark",
+       "y": -46,
+       "width": 320,
+       "height": 183,
+       "alt": "",
+       "if": "{{ props.theme == \"dark\" }}"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "x": 0,
+     "y": 257,
+     "content": "15,361 contributions, December 2025 to December 2026. One block is thirty of them.",
+     "font": "regular",
+     "fontSize": 13,
+     "lineHeight": 1.46154,
+     "fill": "{{ palette.mut }}",
+     "width": 320
+    },
+    {
+     "type": "text",
+     "x": 0,
+     "y": 325,
+     "content": "I build scalable services, APIs, messaging systems and internal tooling.",
+     "font": "medium",
+     "fontSize": 25,
+     "lineHeight": 1.28,
+     "fill": "{{ palette.fg }}",
+     "width": 320,
+     "letterSpacing": -0.75
+    }
+   ]
+  }
+ },
+ "layers": [
+  {
+   "type": "component",
+   "ref": "section"
+  }
+ ]
+}

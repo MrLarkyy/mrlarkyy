@@ -1,0 +1,125 @@
+{
+ "$schema": "https://raw.githubusercontent.com/MrLarkyy/Readmint/main/packages/format/schema/design-v0.schema.json",
+ "version": 0,
+ "title": "LinkedIn",
+ "description": "linkedin.com/in/tadeas-ganzwohl",
+ "canvas": {
+  "width": 320,
+  "height": 248
+ },
+ "assets": {
+  "fonts": {
+   "regular": {
+    "family": "Instrument Sans",
+    "src": "fonts/InstrumentSans-Regular.ttf",
+    "weight": 400,
+    "licence": {
+     "embedding": "allowed",
+     "name": "OFL-1.1"
+    }
+   },
+   "medium": {
+    "family": "Instrument Sans",
+    "src": "fonts/InstrumentSans-Medium.ttf",
+    "weight": 500,
+    "licence": {
+     "embedding": "allowed",
+     "name": "OFL-1.1"
+    }
+   }
+  }
+ },
+ "palette": {
+  "light": {
+   "fg": "#1f2328",
+   "mut": "#59636e",
+   "line": "#e1e5ea"
+  },
+  "dark": {
+   "fg": "#f0f6fc",
+   "mut": "#9198a1",
+   "line": "#2a313c"
+  }
+ },
+ "components": {
+  "section": {
+   "props": {
+    "theme": {
+     "type": "enum",
+     "values": [
+      "light",
+      "dark"
+     ],
+     "default": "light"
+    }
+   },
+   "layers": [
+    {
+     "type": "rect",
+     "x": 0,
+     "y": 48,
+     "width": 320,
+     "height": 1,
+     "fill": "{{ palette.fg }}"
+    },
+    {
+     "type": "text",
+     "x": 0,
+     "y": 66,
+     "content": "Open to long-term\ncollaborations.",
+     "font": "medium",
+     "fontSize": 26,
+     "lineHeight": 1.26923,
+     "fill": "{{ palette.fg }}",
+     "letterSpacing": -0.78
+    },
+    {
+     "type": "text",
+     "x": 0,
+     "y": 142,
+     "content": "Backend-heavy projects, tooling and infrastructure. Best reached on LinkedIn.",
+     "font": "regular",
+     "fontSize": 15,
+     "lineHeight": 1.53333,
+     "fill": "{{ palette.mut }}",
+     "width": 320
+    },
+    {
+     "type": "text",
+     "x": 0,
+     "y": 213,
+     "content": "LinkedIn",
+     "font": "regular",
+     "fontSize": 14.5,
+     "lineHeight": 1.65517,
+     "fill": "{{ palette.mut }}"
+    },
+    {
+     "type": "text",
+     "x": 76,
+     "y": 213,
+     "content": "linkedin.com/in/tadeas-ganzwohl",
+     "font": "medium",
+     "fontSize": 14.5,
+     "lineHeight": 1.65517,
+     "fill": "{{ palette.fg }}"
+    },
+    {
+     "type": "path",
+     "x": 309,
+     "y": 220,
+     "d": "M2 9L9 2M3.5 2H9V7.5",
+     "fill": "none",
+     "stroke": "{{ palette.fg }}",
+     "strokeWidth": 1.4
+    }
+   ]
+  }
+ },
+ "layers": [
+  {
+   "type": "component",
+   "ref": "section"
+  }
+ ]
+}
