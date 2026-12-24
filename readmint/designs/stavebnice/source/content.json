@@ -1,7 +1,7 @@
 {
   "name": "Tadeáš Ganzwohl",
   "role": "Backend engineer. Kotlin and Java on the JVM, currently at we.builders.",
-  "caption": "15,361 contributions, December 2025 to December 2026. One block is thirty of them.",
+  "caption": "{total} contributions, {from} to {to}. One block is {per} of them.",
   "statement": ["I build scalable services, APIs, messaging", "systems and internal tooling."],
   "workedWith": [
     [

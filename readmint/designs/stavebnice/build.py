@@ -140,8 +140,7 @@ def heading(s, w, y):
 
 designs = {}
 FONTS = {"regular": ("InstrumentSans-Regular.ttf", 400), "medium": ("InstrumentSans-Medium.ttf", 500), "semibold": ("InstrumentSans-SemiBold.ttf", 600)}
-IMAGES = {"hero-light": "webp", "hero-dark": "webp", "hero-mobile-light": "webp", "hero-mobile-dark": "webp",
-          "revivenode": "png", "mrbeast-gaming": "png", "diamondxr": "png", "speedsilver": "png"}
+IMAGES = {"revivenode": "png", "mrbeast-gaming": "png", "diamondxr": "png", "speedsilver": "png"}
 
 
 def design(name, title, w, h, layers, description=None, props=None):
@@ -164,26 +163,22 @@ def design(name, title, w, h, layers, description=None, props=None):
 
 
 def hero(m):
-    def model(base, w, h, y=0):
-        return [{"type": "image", "asset": f"{base}-{t}", "y": y, "width": w, "height": h, "alt": "", "if": '{{ props.theme == "%s" }}' % t}
-                for t in ("light", "dark")]
+    """Name and role. The model stands below them as a picture of its own, see model()."""
     if m:
-        ih, crop = round(WM * 480 / 840), 46    # the empty band above the model is for the desktop title
-        y = 44 + 8 + 48 + 10
-        L = [text(0, 0, C["name"], 39, 44, font="medium", track=-0.045),
-             text(0, 52, C["role"], 16, 24, MUT, width=WM),
-             {"type": "group", "y": y, "width": WM, "height": ih - crop, "clip": True, "children": model("hero-mobile", WM, ih, -crop)}]
-        y += ih - crop + 10
-        L.append(text(0, y, C["caption"], 13, 19, MUT, width=WM))
-        y += 38 + 30
-        L.append(text(0, y, " ".join(C["statement"]), 25, 32, font="medium", track=-0.03, width=WM))
-        return L, y + 32 * 3 + 4
-    L = model("hero", W, 480)
-    L += [text(0, 4, C["name"], 68, 68, font="medium", track=-0.045),
-          text(0, 86, C["role"], 19, 28, MUT, width=430),
-          text(0, 440, C["caption"], 14, 20, MUT, width=290),
-          text(0, 524, "\n".join(C["statement"]), 34, 42, font="medium", track=-0.03)]
-    return L, 524 + 84
+        return [text(0, 0, C["name"], 39, 44, font="medium", track=-0.045),
+                text(0, 52, C["role"], 16, 24, MUT, width=WM)], 110
+    return [text(0, 4, C["name"], 68, 68, font="medium", track=-0.045),
+            text(0, 86, C["role"], 19, 28, MUT, width=430)], 146
+
+
+def intro(m):
+    """The model's caption, with the live values of model.json, and the statement."""
+    caption = re.sub(r"\{(\w+)\}", r"{{ model.document.model.\1 }}", C["caption"])
+    if m:
+        return [text(0, 10, caption, 13, 19, MUT, width=WM),
+                text(0, 78, " ".join(C["statement"]), 25, 32, font="medium", track=-0.03, width=WM)], 178
+    return [text(0, 2, caption, 14, 20, MUT, width=290),
+            text(0, 86, "\n".join(C["statement"]), 34, 42, font="medium", track=-0.03)], 170
 
 
 def work(m):
@@ -303,7 +298,8 @@ def contact_row(m, i):
     return L, tops[i + 1] - a
 
 
-ALT_MODEL = "The last twelve months of contributions as a model built from blocks: a stack for every day, one block for every thirty contributions."
+MODEL = "https://raw.githubusercontent.com/MrLarkyy/mrlarkyy/model/model"      # drawn every night by .github/workflows/model.yml
+ALT_MODEL = "The last twelve months of contributions as a model built from blocks, with a stack for every day"
 renders = []
 
 
@@ -323,7 +319,8 @@ def add(name, title, fn, *a, description=None, props=None, set_props=None, file=
 
 names = [n for _, ns in C["workedWith"] for n in ns]
 techs = [n for _, it in C["stack"] for n, _ in it]
-add("hero", C["name"], hero, description=C["role"] + " " + ALT_MODEL)
+add("hero", C["name"], hero, description=C["role"])
+add("intro", "Introduction", intro, description=" ".join(C["statement"]))
 add("work", "Worked with", work, description=", ".join(names))
 add("partner", C["partner"]["title"], partner, description=C["partner"]["text"])
 add("stack", "Stack", stack, description=", ".join(techs))
@@ -345,23 +342,23 @@ json.dump({"$schema": SCHEMA + "renders-v0.schema.json", "renders": renders},
 # ---------------------------------------------------------------- README.md
 
 
-def pic(name, alt, width=None):
+def pic(name, alt, width=None, base="readmint/", ext="svg"):
     """One section for both themes and both sizes.
 
     The order matters. For a reader who picked the dark theme by hand GitHub rewrites the media of every dark source
     so that it always applies, width included, and the first one wins: that has to be the desktop picture."""
     alt = alt.replace("&", "&amp;").replace('"', "&quot;")
     w = f' width="{width}"' if width else ""
-    p = "readmint/" + name
-    return (f'<picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="{p}.dark.svg">'
-            f'<source media="{PHONE} and (prefers-color-scheme: dark)" srcset="{p}-m.dark.svg" width="100%">'
-            f'<source media="{PHONE}" srcset="{p}-m.svg" width="100%">'
-            f'<img alt="{alt}" src="{p}.svg"{w} align="top"></picture>')
+    p = base + name
+    return (f'<picture><source media="(min-width: 501px) and (prefers-color-scheme: dark)" srcset="{p}.dark.{ext}">'
+            f'<source media="{PHONE} and (prefers-color-scheme: dark)" srcset="{p}-m.dark.{ext}" width="100%">'
+            f'<source media="{PHONE}" srcset="{p}-m.{ext}" width="100%">'
+            f'<img alt="{alt}" src="{p}.{ext}"{w} align="top"></picture>')
 
 
 groups = lambda g: "; ".join(f"{a}: {', '.join(x if isinstance(x, str) else x[0] for x in b)}" for a, b in g)
 R = ["<!-- Built by readmint/designs/stavebnice/build.py from source/content.json; edit that file, not this one. -->",
-     pic("hero", f'{C["name"]}. {C["role"]} {" ".join(C["statement"])}'),
+     pic("hero", f'{C["name"]}. {C["role"]}') + pic("", ALT_MODEL, W, base=MODEL, ext="webp") + pic("intro", " ".join(C["statement"])),
      pic("work", "Worked with. " + groups(C["workedWith"])),
      f'<a href="{C["partner"]["url"]}">{pic("partner", C["partner"]["title"] + ", " + C["partner"]["text"])}</a>',
      pic("stack", "Stack. " + groups(C["stack"])),

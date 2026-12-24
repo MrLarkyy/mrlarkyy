@@ -16,6 +16,20 @@
    ]
   },
   {
+   "name": "intro",
+   "design": "intro.json",
+   "variants": [
+    "dark"
+   ]
+  },
+  {
+   "name": "intro-m",
+   "design": "intro-m.json",
+   "variants": [
+    "dark"
+   ]
+  },
+  {
    "name": "work",
    "design": "work.json",
    "variants": [

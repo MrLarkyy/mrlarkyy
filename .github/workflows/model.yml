@@ -1,0 +1,54 @@
+name: Contribution model
+on:
+  schedule:
+    - cron: "41 2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "readmint/model/**"
+      - ".github/workflows/model.yml"
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: model
+  cancel-in-progress: false
+jobs:
+  model:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OUT: ${{ github.workspace }}/out
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build the renderer
+        run: |
+          gcc -O3 -fopenmp -o readmint/model/render readmint/model/render.c -lm
+          python3 -m venv "$RUNNER_TEMP/venv"
+          "$RUNNER_TEMP/venv/bin/pip" install --quiet pillow==12.0.0
+      - name: Read the values of the last model
+        run: |
+          if git fetch --quiet --depth=1 origin model; then git show FETCH_HEAD:model.json > "$RUNNER_TEMP/previous.json"; fi
+      - name: Draw the model
+        env:
+          LOGIN: MrLarkyy
+          GH_TOKEN: ${{ secrets.PROFILE }}
+        run: PREVIOUS="$RUNNER_TEMP/previous.json" "$RUNNER_TEMP/venv/bin/python" readmint/model/model.py "$OUT"
+      # The branch always holds one commit, so the nightly pictures do not pile up in the history.
+      - name: Replace the model branch
+        id: put
+        run: |
+          [ -f "$OUT/model.json" ] || exit 0
+          export GIT_INDEX_FILE="$RUNNER_TEMP/index"
+          export GIT_AUTHOR_NAME="github-actions[bot]" GIT_AUTHOR_EMAIL="41898282+github-actions[bot]@users.noreply.github.com"
+          export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME" GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
+          git --git-dir="$PWD/.git" --work-tree="$OUT" -C "$OUT" add --all .
+          commit=$(git commit-tree "$(git write-tree)" -m "Update the contribution model")
+          git push --quiet --force origin "$commit:refs/heads/model"
+          echo "new=true" >> "$GITHUB_OUTPUT"
+      - name: Update the caption
+        if: steps.put.outputs.new
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run readmint.yml --ref main

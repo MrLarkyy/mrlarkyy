@@ -2,10 +2,10 @@
  "$schema": "https://raw.githubusercontent.com/MrLarkyy/Readmint/main/packages/format/schema/design-v0.schema.json",
  "version": 0,
  "title": "Tadeáš Ganzwohl",
- "description": "Backend engineer. Kotlin and Java on the JVM, currently at we.builders. The last twelve months of contributions as a model built from blocks: a stack for every day, one block for every thirty contributions.",
+ "description": "Backend engineer. Kotlin and Java on the JVM, currently at we.builders.",
  "canvas": {
   "width": 840,
-  "height": 608
+  "height": 146
  },
  "assets": {
   "fonts": {
@@ -26,14 +26,6 @@
      "embedding": "allowed",
      "name": "OFL-1.1"
     }
-   }
-  },
-  "images": {
-   "hero-light": {
-    "src": "images/hero-light.webp"
-   },
-   "hero-dark": {
-    "src": "images/hero-dark.webp"
    }
   }
  },
@@ -63,24 +55,6 @@
    },
    "layers": [
     {
-     "type": "image",
-     "asset": "hero-light",
-     "y": 0,
-     "width": 840,
-     "height": 480,
-     "alt": "",
-     "if": "{{ props.theme == \"light\" }}"
-    },
-    {
-     "type": "image",
-     "asset": "hero-dark",
-     "y": 0,
-     "width": 840,
-     "height": 480,
-     "alt": "",
-     "if": "{{ props.theme == \"dark\" }}"
-    },
-    {
      "type": "text",
      "x": 0,
      "y": 4,
@@ -101,28 +75,6 @@
      "lineHeight": 1.47368,
      "fill": "{{ palette.mut }}",
      "width": 430
-    },
-    {
-     "type": "text",
-     "x": 0,
-     "y": 440,
-     "content": "15,361 contributions, December 2025 to December 2026. One block is thirty of them.",
-     "font": "regular",
-     "fontSize": 14,
-     "lineHeight": 1.42857,
-     "fill": "{{ palette.mut }}",
-     "width": 290
-    },
-    {
-     "type": "text",
-     "x": 0,
-     "y": 524,
-     "content": "I build scalable services, APIs, messaging\nsystems and internal tooling.",
-     "font": "medium",
-     "fontSize": 34,
-     "lineHeight": 1.23529,
-     "fill": "{{ palette.fg }}",
-     "letterSpacing": -1.02
     }
    ]
   }

@@ -1,0 +1,89 @@
+{
+ "$schema": "https://raw.githubusercontent.com/MrLarkyy/Readmint/main/packages/format/schema/design-v0.schema.json",
+ "version": 0,
+ "title": "Introduction",
+ "description": "I build scalable services, APIs, messaging systems and internal tooling.",
+ "canvas": {
+  "width": 320,
+  "height": 178
+ },
+ "assets": {
+  "fonts": {
+   "regular": {
+    "family": "Instrument Sans",
+    "src": "fonts/InstrumentSans-Regular.ttf",
+    "weight": 400,
+    "licence": {
+     "embedding": "allowed",
+     "name": "OFL-1.1"
+    }
+   },
+   "medium": {
+    "family": "Instrument Sans",
+    "src": "fonts/InstrumentSans-Medium.ttf",
+    "weight": 500,
+    "licence": {
+     "embedding": "allowed",
+     "name": "OFL-1.1"
+    }
+   }
+  }
+ },
+ "palette": {
+  "light": {
+   "fg": "#1f2328",
+   "mut": "#59636e",
+   "line": "#e1e5ea"
+  },
+  "dark": {
+   "fg": "#f0f6fc",
+   "mut": "#9198a1",
+   "line": "#2a313c"
+  }
+ },
+ "components": {
+  "section": {
+   "props": {
+    "theme": {
+     "type": "enum",
+     "values": [
+      "light",
+      "dark"
+     ],
+     "default": "light"
+    }
+   },
+   "layers": [
+    {
+     "type": "text",
+     "x": 0,
+     "y": 10,
+     "content": "{{ model.document.model.total }} contributions, {{ model.document.model.from }} to {{ model.document.model.to }}. One block is {{ model.document.model.per }} of them.",
+     "font": "regular",
+     "fontSize": 13,
+     "lineHeight": 1.46154,
+     "fill": "{{ palette.mut }}",
+     "width": 320
+    },
+    {
+     "type": "text",
+     "x": 0,
+     "y": 78,
+     "content": "I build scalable services, APIs, messaging systems and internal tooling.",
+     "font": "medium",
+     "fontSize": 25,
+     "lineHeight": 1.28,
+     "fill": "{{ palette.fg }}",
+     "width": 320,
+     "letterSpacing": -0.75
+    }
+   ]
+  }
+ },
+ "layers": [
+  {
+   "type": "component",
+   "ref": "section"
+  }
+ ]
+}

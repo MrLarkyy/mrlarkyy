@@ -18,9 +18,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      - name: Read the values of the contribution model
+        run: |
+          git fetch --quiet --depth=1 origin model
+          git show FETCH_HEAD:model.json > readmint/model/model.json
       - uses: MrLarkyy/Readmint@v0.5.1
         with:
           login: MrLarkyy
           token: ${{ secrets.PROFILE }}
           commit-message: Update Readmint graphics
           manifest: readmint/designs/stavebnice/renders.json
+          data-json: model=readmint/model/model.json
